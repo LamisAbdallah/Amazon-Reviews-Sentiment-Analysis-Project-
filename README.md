@@ -88,10 +88,9 @@ The model can predict sentiment for new reviews such as:
 
 ## 📈 Results
 
-* LSTM achieved: **XX% accuracy**
-* GRU achieved: **XX% accuracy**
-
-*(Update these values after training)*
+* LSTM achieved: **50% accuracy**
+* GRU achieved:  **50% accuracy**
+Winner: GRU (Accuracy: 0.5000)
 
 
 ## 🚀 How to Run
